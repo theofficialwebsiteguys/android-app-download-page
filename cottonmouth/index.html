@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#2d6a4f" />
+  <meta name="mobile-web-app-capable" content="yes" />
+
+  <!-- ══════════════════════════════════════════
+       CLIENT CONFIG — edit these lines only
+       ══════════════════════════════════════════ -->
+  <title>Cottonmouth — Download App</title>
+
+  <style>
+    :root {
+      --primary:        #046732;   /* main brand color */
+      --accent:         #74c69d;   /* highlight / checkmarks */
+      --text-on-primary:#ffffff;   /* text on primary-colored backgrounds */
+    }
+  </style>
+  <!-- ══════════════════════════════════════════ -->
+
+  <link rel="stylesheet" href="../shared/style.css" />
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-inner">
+
+      <div class="logo-wrap">
+        <!-- Replace assets/logo.png with the client's logo (512×512 recommended) -->
+        <img src="assets/logo.png" alt="Cottonmouth Cannabis logo"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <span class="logo-fallback" style="display:none;" aria-hidden="true">🌿</span>
+      </div>
+
+      <h1 class="app-name">Cottonmouth</h1>
+      <p class="tagline">Order your favorites — fast, easy, and from anywhere.</p>
+
+      <!-- APK download link — update href to your hosted APK URL -->
+      <a class="btn-download" href="assets/app.apk" download="cottonmouth.apk">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 16L7 11H10V4H14V11H17L12 16Z" fill="currentColor"/>
+          <path d="M20 18H4V20H20V18Z" fill="currentColor"/>
+        </svg>
+        Download App
+      </a>
+
+      <div class="app-meta">
+        <span>v1.0.0</span>
+        <span class="sep">·</span>
+        <span>34.5MB</span>
+        <span class="sep">·</span>
+        <span>Android</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Install steps ── -->
+  <section class="section">
+    <p class="section-label">How to install</p>
+    <ol class="steps-list">
+      <li>
+        <span class="step-num">1</span>
+        <div class="step-body">
+          <strong>Download the APK</strong>
+          <span>Tap the button above and save the file to your device.</span>
+        </div>
+      </li>
+      <li>
+        <span class="step-num">2</span>
+        <div class="step-body">
+          <strong>Allow unknown sources</strong>
+          <span>When prompted, tap <em>Settings</em> and enable <em>Install unknown apps</em> for your browser.</span>
+        </div>
+      </li>
+      <li>
+        <span class="step-num">3</span>
+        <div class="step-body">
+          <strong>Install &amp; open</strong>
+          <span>Tap the downloaded file, follow the prompts, then launch the app.</span>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <p class="footer-powered">
+      Powered by <a href="https://getcannaos.com" target="_blank" rel="noopener">CannaOS</a>
+    </p>
+  </footer>
+
+</div>
+
+</body>
+</html>
